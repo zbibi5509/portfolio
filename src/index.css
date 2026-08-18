@@ -1,0 +1,665 @@
+@import "tailwindcss";
+
+
+/* ============================== */
+/* GENERAL */
+/* ============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+
+/* ============================== */
+/* INTRO IMAGE ANIMATION */
+/* ============================== */
+
+.intro-image {
+  opacity: 0;
+  transform: translateX(-60px);
+
+  animation:
+    introImageReveal
+    1s
+    ease-out
+    forwards;
+}
+
+
+@keyframes introImageReveal {
+
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+
+/* ============================== */
+/* INTRO TEXT ANIMATION */
+/* ============================== */
+
+.intro-text {
+  opacity: 0;
+  transform: translateX(60px);
+
+  animation:
+    introTextReveal
+    1s
+    ease-out
+    0.2s
+    forwards;
+}
+
+
+@keyframes introTextReveal {
+
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+
+/* ============================== */
+/* HERO INITIAL STATE */
+/* ============================== */
+
+.hero-left {
+  opacity: 0;
+  transform: translateX(-60px);
+}
+
+
+.hero-right {
+  opacity: 0;
+  transform: translateX(60px);
+}
+
+
+/* ============================== */
+/* HERO LEFT ANIMATION */
+/* ============================== */
+
+.hero-left.show {
+  opacity: 1;
+  transform: translateX(0);
+
+  transition:
+    opacity 0.9s ease-out,
+    transform 0.9s ease-out;
+}
+
+
+/* ============================== */
+/* HERO RIGHT ANIMATION */
+/* ============================== */
+
+.hero-right.show {
+  opacity: 1;
+  transform: translateX(0);
+
+  transition:
+    opacity 1s ease-out 0.2s,
+    transform 1s ease-out 0.2s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================== */
+/* EXPERTISE HEADING */
+/* ============================== */
+
+.expertise-heading {
+  opacity: 0;
+  transform: translateY(50px);
+
+  animation: expertiseHeading 0.9s ease-out forwards;
+
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+
+/* ============================== */
+/* EXPERTISE CARDS */
+/* ============================== */
+
+.expertise-card {
+  background: white;
+  border: 1px solid #DED7CC;
+  border-radius: 16px;
+  padding: 32px;
+
+  opacity: 0;
+  transform: translateY(60px);
+
+  animation: expertiseCard 0.8s ease-out forwards;
+
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+
+/* ============================== */
+/* CARD DELAY */
+/* ============================== */
+
+.expertise-card:nth-child(1) {
+  animation-range: entry 0% cover 30%;
+}
+
+.expertise-card:nth-child(2) {
+  animation-range: entry 5% cover 35%;
+}
+
+.expertise-card:nth-child(3) {
+  animation-range: entry 10% cover 40%;
+}
+
+
+/* ============================== */
+/* HOVER */
+/* ============================== */
+
+.expertise-card:hover {
+  transform: translateY(-8px);
+  border-color: #D4AF37;
+}
+
+
+/* ============================== */
+/* ANIMATIONS */
+/* ============================== */
+
+@keyframes expertiseHeading {
+
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes expertiseCard {
+
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+
+
+
+
+
+
+
+/* ============================== */
+/* SCROLL ANIMATIONS */
+/* ============================== */
+
+@keyframes projectsHeadingReveal {
+
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes projectCardReveal {
+
+  from {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* ============================== */
+/* SMOOTH NAVBAR SCROLL */
+/* ============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+/* ============================== */
+/* SMOOTH SCROLL */
+/* ============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ============================== */
+/* SKILLS SECTION */
+/* ============================== */
+
+.skills-section {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.skills-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ============================== */
+/* HEADING */
+/* ============================== */
+
+.skills-heading {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease 0.2s;
+}
+
+.skills-section.show .skills-heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ============================== */
+/* SKILL ITEMS */
+/* ============================== */
+
+.skill-item {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: all 0.7s ease;
+}
+
+.skills-section.show .skill-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Different timing */
+
+.skills-section.show .skill-item:nth-child(1) {
+  transition-delay: 0.2s;
+}
+
+.skills-section.show .skill-item:nth-child(2) {
+  transition-delay: 0.3s;
+}
+
+.skills-section.show .skill-item:nth-child(3) {
+  transition-delay: 0.4s;
+}
+
+.skills-section.show .skill-item:nth-child(4) {
+  transition-delay: 0.5s;
+}
+
+.skills-section.show .skill-item:nth-child(5) {
+  transition-delay: 0.6s;
+}
+
+.skills-section.show .skill-item:nth-child(6) {
+  transition-delay: 0.7s;
+}
+
+.skills-section.show .skill-item:nth-child(7) {
+  transition-delay: 0.8s;
+}
+
+
+/* ============================== */
+/* SKILL BARS */
+/* ============================== */
+
+.skill-bar {
+  height: 100%;
+  width: 0;
+  background: #A98788;
+  border-radius: 999px;
+  transition: width 1.2s ease;
+}
+
+
+/* Bars */
+
+.skills-section.show .html-bar {
+  width: 90%;
+}
+
+.skills-section.show .css-bar {
+  width: 85%;
+}
+
+.skills-section.show .tailwind-bar {
+  width: 85%;
+}
+
+.skills-section.show .js-bar {
+  width: 65%;
+}
+
+.skills-section.show .react-bar {
+  width: 60%;
+}
+
+.skills-section.show .github-bar {
+  width: 70%;
+}
+
+.skills-section.show .vercel-bar {
+  width: 65%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* projects */
+
+
+
+
+/* ============================== */
+/* PROJECTS */
+/* ============================== */
+
+.projects-heading {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.9s ease;
+}
+
+.project-card {
+  background: white;
+  border: 1px solid #DED7CC;
+  border-radius: 18px;
+  padding: 24px;
+
+  opacity: 0;
+  transform: translateY(70px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* ============================== */
+/* SHOW ANIMATION */
+/* ============================== */
+
+#projects.show .projects-heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+#projects.show .project-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Cards one by one */
+
+#projects.show .project-card:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+#projects.show .project-card:nth-child(2) {
+  transition-delay: 0.25s;
+}
+
+#projects.show .project-card:nth-child(3) {
+  transition-delay: 0.4s;
+}
+
+#projects.show .project-card:nth-child(4) {
+  transition-delay: 0.55s;
+}
+
+
+/* ============================== */
+/* HOVER */
+/* ============================== */
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #D4AF37;
+  box-shadow: 0 15px 35px rgba(64, 55, 53, 0.08);
+}
+
+
+/* ============================== */
+/* TECHNOLOGY */
+/* ============================== */
+
+.tech {
+  padding: 6px 12px;
+  background: #F5F1EA;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #6B716C;
+}
+
+
+/* ============================== */
+/* SMOOTH NAVBAR SCROLL */
+/* ============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* education */
+
+.education-heading {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: educationHeading 0.9s ease-out forwards;
+}
+
+.education-card {
+  opacity: 0;
+  transform: translateY(35px);
+  animation: educationCard 0.9s ease-out 0.25s forwards;
+}
+
+.education-card:nth-child(2) {
+  animation-delay: 0.45s;
+}
+
+@keyframes educationHeading {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes educationCard {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+/* footer */
+/* aniamtion */
+
+/* ==============================
+   FOOTER ANIMATION
+================================ */
+
+.footer-item,
+.footer-bottom {
+  opacity: 0;
+  transform: translateY(35px);
+}
+
+
+/* Footer reached */
+
+.footer-section.show .footer-item,
+.footer-section.show .footer-bottom {
+  opacity: 1;
+  transform: translateY(0);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+
+/* First content */
+
+.footer-section.show .footer-item:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+
+/* Divider */
+
+.footer-section.show .footer-item:nth-child(2) {
+  transition-delay: 0.25s;
+}
+
+
+/* Bottom */
+
+.footer-section.show .footer-bottom {
+  transition-delay: 0.4s;
+}
