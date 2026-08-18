@@ -35,7 +35,7 @@ const Footer = () => {
       id="contact"
       className="
         footer-section
-        bg-[#E8DDD7]
+        bg-[#F8F6F1]
         text-[#403936]
         overflow-hidden
       "
