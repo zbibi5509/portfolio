@@ -344,7 +344,7 @@ const Education = () => {
                   "
                 >
                   Completed my intermediate education in
-                  Computer Science, which developed my interest is
+                  Computer Science, which developed my interest
                   in technology and software development.
                 </p>
 
