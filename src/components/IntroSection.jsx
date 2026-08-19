@@ -1,4 +1,4 @@
-import img1 from "../assets/ChatGPT Image Aug 16, 2026, 04_21_04 AM.png";
+import img1 from "../assets/ChatGPT Image Aug 19, 2026, 12_51_22 AM.png";
 
 const IntroSection = () => {
   return (
@@ -78,23 +78,25 @@ const IntroSection = () => {
                 rounded-full
                 overflow-hidden
                 border-[6px]
-                sm:border-8
-                border-[#DED7CC]
+                 sm:border-8
+                 border-[#DED7CC]
+
                 shadow-xl
-                shrink-0
+              transition-transform duration-500 hover:scale-110
+
               "
             >
 
-              <img
+                <img
                 src={img1}
                 alt="Zainab Bibi"
                 className="
                   w-full
-                  h-full
-                  object-cover
+                  h-auto pt-2
+                  object-contain
                 "
               />
-
+ 
             </div>
 
           </div>
